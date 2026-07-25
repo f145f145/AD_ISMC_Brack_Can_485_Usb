@@ -1,0 +1,77 @@
+Removed Pin From Net: NetName=CANH Pin=H3-1
+Removed Pin From Net: NetName=CANL Pin=H3-2
+Removed Pin From Net: NetName=USB_GND Pin=H3-3
+Removed Pin From Net: NetName=USB_D+ Pin=H3-4
+Removed Pin From Net: NetName=USB_D- Pin=H3-5
+Removed Pin From Net: NetName=USB_VBUS Pin=H3-6
+Removed Pin From Net: NetName=CANH Pin=H13-1
+Removed Pin From Net: NetName=CANL Pin=H13-2
+Removed Pin From Net: NetName=USB_GND Pin=H13-3
+Removed Pin From Net: NetName=USB_D+ Pin=H13-4
+Removed Pin From Net: NetName=USB_D- Pin=H13-5
+Removed Pin From Net: NetName=USB_VBUS Pin=H13-6
+Removed Pin From Net: NetName=0V Pin=H13-7
+Removed Pin From Net: NetName=0V Pin=H13-8
+Change Component DesignItemId : Designator=H13 Old DesignItemId=BM06B-GHS-TBT(LF)(SN)_C189892 New DesignItemId=SM08B-GHS-TB(LF)(SN)
+Change Component DesignItemId : Designator=H3 Old DesignItemId=Pin HDR1X6 New DesignItemId=Pin HDR1X8
+Change Component Footprint: Designator=H13 Old Footprint=CONN-SMD_6P-P1.25_BM06B-GHS-TBT-LF-SN-N New Footprint=CONN-SMD_SM08B-GHS-TB-LF-SN
+Change Component Footprint: Designator=H9 Old Footprint=CONN-TH_MR30-M New Footprint=CONN-TH_MR30-M-PCB
+Change Component Footprint: Designator=H3 Old Footprint=HDR-TH_6P-P2.00-V-M New Footprint=HDR-TH_8P-P2.00-V-M
+Change Component Comment : Designator=H3 Old Comment=1°¡6P-2.0≤Â’Î New Comment=Pin HDR1X8
+Change Component Comment : Designator=H13 Old Comment=GH1.25-6P ¡¢Ã˘ New Comment=SM08B-GHS-TB(LF)(SN)
+Change Component Description : Designator=H3 Old Description=µ•≈≈6P≈≈’Î New Description=µ•≈≈8P≈≈’Î
+Change component parameters: Designator = "H13" ("H13"); Footprint = "CONN-SMD_6P-P1.25_BM06B-GHS-TBT-LF-SN-N"; UniqueID = "\AKIFLNET" ("\AKIFLNET")
+Change component parameters (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Colour"; Value = "∞◊…´"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Material"; Value = "¡◊«‡Õ≠"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact Plating"; Value = "Œ˝"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Current Rating (Max)"; Value = "1A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20221128/D5F81EE9B4EA03745FB033843433A0AF.pdf"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Device"; Value = "SM08B-GHS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Flame Retardant Rating"; Value = "UL94V-0"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "LCSC Part Name"; Value = "1x8P º‰æ‡:1.25mm Œ‘Ã˘ œµ¡–:GH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "JST"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer Part"; Value = "SM08B-GHS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mounting Style"; Value = "Œ‘Ã˘"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Pins"; Value = "8P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of PINs Per Row"; Value = "8"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Operating Temperature Range"; Value = "-25°Ê~+85°Ê"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pins Structure"; Value = "1x8P"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Pitch"; Value = "1.25mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Plastic Material"; Value = "PA9T"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Rated Voltage (Max)"; Value = "50V"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Reference Series"; Value = "GH"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Row Spacing"; Value = "-"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplementary Features"; Value = "∏®÷˙∫∏Ω≈"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Footprint"; Value = "SMD,P=1.25mm,Œ‘Ã˘"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Supplier Part"; Value = "C265111"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Symbol"; Value = "SM08B-GHS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "X-Length of Bottom Edge on Board (Spacing Line)"; Value = "13.25mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Y-Width of Bottom Edge on Board"; Value = "4.13mm"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Z-Height of the Board"; Value = "4.25mm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=CANH Pin=H3-3
+Added Pin To Net: NetName=CANL Pin=H3-4
+Added Pin To Net: NetName=USB_GND Pin=H3-5
+Added Pin To Net: NetName=USB_D- Pin=H3-6
+Added Pin To Net: NetName=USB_D+ Pin=H3-7
+Added Pin To Net: NetName=USB_VBUS Pin=H3-8
+Added Pin To Net: NetName=USB_VBUS Pin=H13-1
+Added Pin To Net: NetName=USB_D+ Pin=H13-2
+Added Pin To Net: NetName=USB_D- Pin=H13-3
+Added Pin To Net: NetName=USB_GND Pin=H13-4
+Added Pin To Net: NetName=CANL Pin=H13-5
+Added Pin To Net: NetName=CANH Pin=H13-6
+Added Pin To Net: NetName=0V Pin=H13-9
+Added Pin To Net: NetName=0V Pin=H13-10
+Added Pin To Net: NetName=RS485A Pin=H3-1
+Added Pin To Net: NetName=RS485A Pin=H13-8
+Added Net: Name=RS485A
+Added Pin To Net: NetName=RS485B Pin=H3-2
+Added Pin To Net: NetName=RS485B Pin=H13-7
+Added Net: Name=RS485B
+Change Class Name : Old Net Name=Ω ≥µµÁª˙∂À◊”∞Â‘≠¿ÌÕºV1.0 New Net Name=AD_ISMC_Brack_Can_485_Usb_Connector
+Added Member To Class: ClassName=AD_ISMC_Brack_Can_485_Usb_Connector Member=Component H4 1°¡6P-2.0≤Â’Î

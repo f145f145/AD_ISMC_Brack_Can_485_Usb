@@ -1,0 +1,58 @@
+Removed Pin From Net: NetName=USB_VBUS Pin=H13-1
+Removed Pin From Net: NetName=USB_D+ Pin=H13-2
+Removed Pin From Net: NetName=USB_D- Pin=H13-3
+Removed Pin From Net: NetName=USB_GND Pin=H13-4
+Removed Pin From Net: NetName=CANL Pin=H13-5
+Removed Pin From Net: NetName=CANH Pin=H13-6
+Removed Pin From Net: NetName=RS485B Pin=H13-7
+Removed Pin From Net: NetName=RS485A Pin=H13-8
+Removed Pin From Net: NetName=0V Pin=H13-9
+Removed Pin From Net: NetName=0V Pin=H13-10
+Removed Member From Class: ClassName=AD_ISMC_Brack_Can_485_Usb_Connector Member=U??
+Change Component Designator: OldDesignator=U?? NewDesignator=H13
+Added Component: Designator=H?(CONN-SMD_4P-P1.25_SM04B-GHS-TB-LF-SN)
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Colour"; Value = "°×É«"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Material"; Value = "Á×ÇàÍ­"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact Plating"; Value = "Îý"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current Rating (Max)"; Value = "1A"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://atta.szlcsc.com/upload/public/pdf/source/20180323/112205B2CF875947C9562BFC7B01FA26.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "SM04B-GHS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Flame Retardant Rating"; Value = "UL94V-0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extended Part"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LCSC Part Name"; Value = "1x4P ¼ä¾à:1.25mm ÎÔÌù ÏµÁÐ:GH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "JST"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "SM04B-GHS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Style"; Value = "ÎÔÌù"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Pins"; Value = "4P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of PINs Per Row"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Rows"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Operating Temperature Range"; Value = "-25¡æ~+85¡æ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pins Structure"; Value = "1x4P"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pitch"; Value = "1.25mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Plastic Material"; Value = "PA9T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rated Voltage (Max)"; Value = "50V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reference Series"; Value = "GH"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Row Spacing"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplementary Features"; Value = "¸¨Öúº¸½Å"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Footprint"; Value = "SMD,P=1.25mm,ÎÔÌù"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C189895"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "SM04B-GHS-TB(LF)(SN)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "X-Length of Bottom Edge on Board (Spacing Line)"; Value = "8.25mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Y-Width of Bottom Edge on Board"; Value = "4.13mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Z-Height of the Board"; Value = "4.25mm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=CANL Pin=H13-1
+Added Pin To Net: NetName=CANH Pin=H13-2
+Added Pin To Net: NetName=RS485B Pin=H13-3
+Added Pin To Net: NetName=RS485A Pin=H13-4
+Added Pin To Net: NetName=0V Pin=H13-5
+Added Pin To Net: NetName=0V Pin=H13-6
+Added Pin To Net: NetName=USB_VBUS Pin=H?-1
+Added Pin To Net: NetName=USB_D+ Pin=H?-2
+Added Pin To Net: NetName=USB_D- Pin=H?-3
+Added Pin To Net: NetName=USB_GND Pin=H?-4
+Added Pin To Net: NetName=0V Pin=H?-5
+Added Pin To Net: NetName=0V Pin=H?-6
+Added Member To Class: ClassName=AD_ISMC_Brack_Can_485_Usb_Connector Member=Component H? SM04B-GHS-TB(LF)(SN)
